@@ -1,0 +1,17 @@
+{
+  "name": "logger-system",
+  "version": "1.0.0",
+  "description": "Extensible and type-safe logging system in TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "check-types": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7"
+  }
+}
