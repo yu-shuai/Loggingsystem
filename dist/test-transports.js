@@ -3,11 +3,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const types_js_1 = require("./types.js");
 const console_js_1 = require("./transports/console.js");
 const file_js_1 = require("./transports/file.js");
-// 初始化控制台输出端，过滤阈值为 INFO (只输出 INFO, WARNING, ERROR)
 const consoleTransport = new console_js_1.ConsoleTransport({ level: types_js_1.LogLevel.INFO });
-// 初始化文件输出端，过滤阈值为 WARNING (只输出 WARNING, ERROR)
 const fileTransport = new file_js_1.FileTransport({ filePath: './app.log', level: types_js_1.LogLevel.WARNING });
-// 定义三个不同等级的日志测试项
 const testEntry1 = {
     timestamp: new Date(),
     level: types_js_1.LogLevel.VERBOSE,

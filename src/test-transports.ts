@@ -2,13 +2,9 @@ import { LogLevel } from './types.js';
 import { ConsoleTransport } from './transports/console.js';
 import { FileTransport } from './transports/file.js';
 
-// 初始化控制台输出端，过滤阈值为 INFO (只输出 INFO, WARNING, ERROR)
 const consoleTransport = new ConsoleTransport({ level: LogLevel.INFO });
-
-// 初始化文件输出端，过滤阈值为 WARNING (只输出 WARNING, ERROR)
 const fileTransport = new FileTransport({ filePath: './app.log', level: LogLevel.WARNING });
 
-// 定义三个不同等级的日志测试项
 const testEntry1 = {
   timestamp: new Date(),
   level: LogLevel.VERBOSE,

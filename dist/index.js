@@ -14,14 +14,10 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
     for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-// 核心类型与枚举
 __exportStar(require("./types.js"), exports);
-// Logger 接口与主实现类
 __exportStar(require("./logger.interface.js"), exports);
 __exportStar(require("./logger.js"), exports);
-// 输出端相关 (抽象基类与各种介质实现)
 __exportStar(require("./transports/base.js"), exports);
 __exportStar(require("./transports/console.js"), exports);
 __exportStar(require("./transports/file.js"), exports);
-// 格式化器相关
 __exportStar(require("./formatters/json-formatter.js"), exports);
